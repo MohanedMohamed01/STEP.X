@@ -1,0 +1,146 @@
+
+.notFound {
+  min-height: 100vh;
+
+  background:
+    radial-gradient(
+      circle at center,
+      #252027 0%,
+      #111115 45%,
+      #09090b 100%
+    );
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 60px 20px;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+.content {
+  max-width: 650px;
+  position: relative;
+}
+
+/* Error Code */
+
+.errorCode {
+  display: block;
+
+  font-size: clamp(110px, 20vw, 190px);
+  font-weight: 900;
+  font-style: italic;
+  line-height: 1;
+
+  color: #ff1238;
+
+  text-shadow: 0 10px 50px #ff123844;
+}
+
+/* Heading */
+
+.content h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  font-weight: 900;
+  margin: 20px 0;
+}
+
+.content h1 span {
+  color: #ff1238;
+}
+
+/* Description */
+
+.content p {
+  color: #aaaab2;
+
+  font-size: 15px;
+  line-height: 1.8;
+
+  max-width: 480px;
+  margin: 0 auto 35px;
+}
+
+/* Buttons */
+
+.actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.homeButton,
+.productsButton {
+  padding: 14px 25px;
+  border-radius: 30px;
+
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+
+  transition: 0.3s;
+}
+
+.homeButton {
+  background: #ff1238;
+  color: white;
+}
+
+.homeButton:hover {
+  background: white;
+  color: #ff1238;
+  transform: translateY(-4px);
+}
+
+.productsButton {
+  border: 1px solid #555;
+  color: white;
+}
+
+.productsButton:hover {
+  border-color: #ff1238;
+  color: #ff1238;
+  transform: translateY(-4px);
+}
+
+/* Brand */
+
+.brand {
+  display: block;
+
+  margin-top: 55px;
+
+  font-size: 27px;
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: -1px;
+
+  color: #777780;
+}
+
+.brand span {
+  color: #ff1238;
+}
+
+/* Responsive */
+
+@media (max-width: 500px) {
+  .content p {
+    font-size: 13px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .homeButton,
+  .productsButton {
+    width: 200px;
+  }
+}

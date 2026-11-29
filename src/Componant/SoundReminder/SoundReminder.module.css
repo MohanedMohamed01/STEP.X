@@ -1,0 +1,87 @@
+
+.soundControl {
+  display: flex;
+  align-items: center;
+}
+
+.soundButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  padding: 10px 14px;
+
+  background: #19191e;
+  border: 1px solid #38383f;
+  border-radius: 30px;
+
+  color: #c5c5cc;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.soundButton:hover {
+  border-color: #ff1238;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.soundIcon {
+  font-size: 15px;
+}
+
+.statusDot {
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+  background: #777780;
+
+  transition: 0.3s;
+}
+
+.active {
+  background: #24131a;
+  border-color: #ff1238;
+  color: white;
+}
+
+.active .statusDot {
+  background: #ff1238;
+  box-shadow: 0 0 10px #ff1238;
+
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.3;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 450px) {
+  .soundButton {
+    width: 38px;
+    height: 38px;
+    padding: 0;
+
+    gap: 0;
+    border-radius: 50%;
+  }
+
+  .soundText,
+  .statusDot {
+    display: none;
+  }
+}
