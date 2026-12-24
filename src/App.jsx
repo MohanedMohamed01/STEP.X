@@ -8,6 +8,7 @@ import ProductDetails from "./Componant/Product/Product"
 import Product from "./Componant/Product/Product";
 import NotFound from "./Componant/NotFound/NotFound"
 import Login from "./Componant/Login/Login";
+import Register from "./Componant/Register/Register";
 
 
 
@@ -20,6 +21,7 @@ function App() {
     {path:"Products/:id", element: <Product/>}
     ]},
     {path: "/Login", element: <Login/>},
+    {path: "/Register", element: <Register/>},
     {path:"*", element: <NotFound/>}
   ])
 
@@ -28,7 +30,6 @@ function App() {
 
   <RouterProvider router={pathes}></RouterProvider>
   
-
      </>
   )
 }
