@@ -347,7 +347,9 @@
 
 @media (max-width: 560px) {
   .shopButton {
-    display: none;
+    padding: 9px 12px;
+    font-size: 11px;
+    white-space: nowrap;
   }
 
   .helloUser {
