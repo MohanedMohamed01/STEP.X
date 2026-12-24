@@ -72,27 +72,43 @@ function Register() {
           </p>
 
           <div className={styles.visualContent}>
-            <span className={styles.tagline}>
-              MOVE DIFFERENT. MOVE WITH STEPX.
-            </span>
+            <span className={styles.tagline}>STEPX MEMBERS CLUB</span>
 
             <h1>
-              Every Step
+              Join the
               <br />
-              <span>Starts Here.</span>
+              <span>Movement.</span>
             </h1>
 
             <p>
-              Create your StepX account and discover
-              a world of style, comfort and confidence.
+              One account for faster checkout, saved favorites and drops
+              before everyone else.
             </p>
 
-            <div className={styles.shoeFrame}>
-              <img
-                src="/images/login-re.png"
-                alt="StepX featured sneaker"
-                className={styles.shoeImage}
-              />
+            <div className={styles.perks}>
+              <div className={styles.perk}>
+                <span className={styles.perkIcon}>✓</span>
+                <div>
+                  <strong>Early access</strong>
+                  <small>Shop new collections before public release.</small>
+                </div>
+              </div>
+
+              <div className={styles.perk}>
+                <span className={styles.perkIcon}>✓</span>
+                <div>
+                  <strong>Order tracking</strong>
+                  <small>Follow every order from checkout to delivery.</small>
+                </div>
+              </div>
+
+              <div className={styles.perk}>
+                <span className={styles.perkIcon}>✓</span>
+                <div>
+                  <strong>Member offers</strong>
+                  <small>Exclusive deals made for StepX members.</small>
+                </div>
+              </div>
             </div>
           </div>
 
@@ -103,13 +119,13 @@ function Register() {
 
         <div className={styles.formSide}>
           <div className={styles.formHeader}>
-            <span className={styles.welcome}>JOIN STEPX</span>
+            <span className={styles.welcome}>CREATE YOUR ACCOUNT</span>
 
             <h2>
-              Create <span>Account</span>
+              Sign <span>Up</span>
             </h2>
 
-            <p>Fill in your details to get started.</p>
+            <p>Takes less than a minute to join StepX.</p>
           </div>
 
           <form className={styles.form} onSubmit={formik.handleSubmit} noValidate>
@@ -246,7 +262,7 @@ function Register() {
           </form>
 
           <div className={styles.bottomText}>
-            <span>Already have an account?</span>
+            <span>Already a member?</span>
 
             <Link to="/Login">Sign In</Link>
           </div>
