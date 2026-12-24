@@ -96,6 +96,25 @@ export async function loginUser({ email, password, remember }) {
   const session = { name: user.name, email: user.email };
   const storage = remember ? localStorage : sessionStorage;
   storage.setItem(SESSION_KEY, JSON.stringify(session));
+  window.dispatchEvent(new Event("stepx-auth-change"));
 
   return { ok: true, user: session };
+}
+
+export function getSession() {
+  try {
+    return (
+      JSON.parse(localStorage.getItem(SESSION_KEY)) ||
+      JSON.parse(sessionStorage.getItem(SESSION_KEY)) ||
+      null
+    );
+  } catch {
+    return null;
+  }
+}
+
+export function logoutUser() {
+  localStorage.removeItem(SESSION_KEY);
+  sessionStorage.removeItem(SESSION_KEY);
+  window.dispatchEvent(new Event("stepx-auth-change"));
 }
