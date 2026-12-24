@@ -72,7 +72,13 @@ function Login() {
               a world of style, comfort and confidence.
             </p>
 
-            <img src="/images/login-re.png"alt="StepX featured sneaker"className={styles.shoeImage}/>
+            <div className={styles.shoeFrame}>
+              <img
+                src="/images/login-re.png"
+                alt="StepX featured sneaker"
+                className={styles.shoeImage}
+              />
+            </div>
 
           </div>
 

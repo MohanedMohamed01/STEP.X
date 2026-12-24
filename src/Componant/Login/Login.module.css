@@ -20,7 +20,7 @@
 .loginContainer {
   width: 85%;
   max-width: 1150px;
- height: 90vh;
+  min-height: min(760px, calc(100vh - 70px));
 
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -100,31 +100,6 @@
   font-size: 14px;
   line-height: 1.8;
   max-width: 350px;
-}
-
-.shoeImage {
-  display: block;
-
-  width: 115%;
-  max-width: 530px;
-
-  margin: 10px auto 0;
-
-  object-fit: contain;
-  filter: drop-shadow(0 25px 30px #000b);
-
-  transform: rotate(-10deg);
-  animation: floatShoe 4s ease-in-out infinite;
-}
-
-@keyframes floatShoe {
-  0%, 100% {
-    transform: translateY(0) rotate(-10deg);
-  }
-
-  50% {
-    transform: translateY(-12px) rotate(-7deg);
-  }
 }
 
 .visualFooter {
@@ -354,31 +329,25 @@
 
 .shoeFrame {
   width: 100%;
-  height: 300px;
+  height: clamp(180px, 25vh, 235px);
 
   position: relative;
-  overflow: hidden;
-
-  margin-top: 15px;
+  margin-top: 10px;
 }
 
 .shoeImage {
   position: absolute;
-
-  width: 100%;
-  max-width: none;
-  height: 150px;
-
-  right: 25px;
-  top: 125%;
-
-  transform: translateY(-50%);
-
+  inset: 0;
+  margin: auto;
 
   display: block;
+  width: min(112%, 530px);
+  height: 100%;
 
-  filter: drop-shadow(0 20px 25px #000b);
+  object-fit: contain;
+  filter: drop-shadow(0 22px 28px #000b);
 
+  transform: rotate(-8deg);
   animation: floatShoe 4s ease-in-out infinite;
 }
 
@@ -548,12 +517,12 @@
   .loginContainer {
     width: 100%;
     max-width: 550px;
-    height: auto;
+    min-height: auto;
     grid-template-columns: 1fr;
   }
 
   .visual {
-    min-height: 360px;
+    min-height: auto;
     padding: 25px 30px;
     gap: 18px;
   }
@@ -573,23 +542,12 @@
   }
 
   .shoeFrame {
-    height: 170px;
+    height: 185px;
     margin-top: 8px;
   }
 
   .shoeImage {
-    position: absolute;
-
-    width: 100%;
-    max-width: 440px;
-    height: 100%;
-
-    left: 50%;
-    right: auto;
-    top: 50%;
-
-    transform: translate(-50%, -50%);
-    object-fit: contain;
+    width: min(100%, 440px);
   }
 
   .visualFooter {
@@ -625,7 +583,7 @@
   .loginContainer {
     width: 100%;
     max-width: 430px;
-    height: auto;
+    min-height: auto;
     border-radius: 15px;
   }
 
@@ -657,21 +615,12 @@
 
   .shoeFrame {
     width: 100%;
-    height: 135px;
-    margin-top: 5px;
+    height: clamp(132px, 38vw, 165px);
+    margin-top: 6px;
   }
 
   .shoeImage {
-    width: 100%;
-    max-width: 350px;
-    height: 100%;
-    
-    left: 50%;
-    right: auto;
-    top: 50%;
-
-    transform: translate(-50%, -50%);
-    object-fit: contain;
+    width: min(100%, 350px);
   }
 
   .visualFooter {
@@ -765,7 +714,7 @@
   }
 
   .shoeFrame {
-    height: 115px;
+    height: 122px;
   }
 
   .formSide {
